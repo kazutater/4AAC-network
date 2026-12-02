@@ -1,3 +1,7 @@
+http:// {
+    respond "Welcome to the official 4AAC Staff Network!"
+}
+
 http://home.4aac {
     respond "Welcome to the official 4AAC Staff Network!"
 }
