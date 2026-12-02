@@ -1,0 +1,13 @@
+http://home.4aac {
+    respond "Welcome to the official 4AAC Staff Network!"
+}
+
+http://alex.4aac {
+    root * /srv/sites/alex
+    file_server
+}
+
+http://sam.4aac {
+    root * /srv/sites/sam
+    file_server
+}
