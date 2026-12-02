@@ -1,0 +1,10 @@
+4aac:1053 {
+    template IN A {
+        match .*\.4aac\.$
+        answer "{{ .Name }} 60 IN A TAILSCALE_IP_HERE"
+    }
+    log
+}
+.:1053 {
+    forward . 1.1.1.1
+}
